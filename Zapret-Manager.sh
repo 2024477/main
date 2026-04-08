@@ -1,6 +1,6 @@
 #!/bin/sh
 # ==========================================
-# 
+# v1.0
 # =========================================
 ZAPRET_MANAGER_VERSION="9.3"; STR_VERSION_AUTOINSTALL="v7"; ZAPRET_VERSION="72.20260307"
 TEST_HOST="https://rr1---sn-gvnuxaxjvh-jx3z.googlevideo.com"; LAN_IP=$(uci get network.lan.ipaddr 2>/dev/null | cut -d/ -f1)
